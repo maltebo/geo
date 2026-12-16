@@ -66,7 +66,7 @@ class Settings(BaseSettings):
     # if the default ever stops resolving (Google occasionally renames preview models).
     gemini_model: str = Field(default="gemini-3.1-flash-lite", alias="GEMINI_MODEL")
     # Number of LLM calls (not rows picked) per nightly run.
-    ai_extract_nightly_budget: int = Field(default=300, alias="AI_EXTRACT_NIGHTLY_BUDGET")
+    ai_extract_nightly_budget: int = Field(default=30, alias="AI_EXTRACT_NIGHTLY_BUDGET")
     # LLM calls per minute — stay below the free-tier RPM limit with a safety margin.
     # Gemini 3.1 Flash Lite allows 15 RPM; 10 RPM leaves a 33% buffer.
     ai_extract_rpm: int = Field(default=10, alias="AI_EXTRACT_RPM")
